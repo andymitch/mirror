@@ -1,0 +1,9 @@
+# Swift / SwiftPM build artifacts
+.build/
+.swiftpm/
+
+# Built app bundle (produced by build.sh)
+Mirror.app/
+
+# macOS
+.DS_Store
