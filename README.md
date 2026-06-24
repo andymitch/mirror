@@ -21,8 +21,8 @@ open. Nothing is recorded, stored, or sent anywhere — the feed stays on device
 Requires the Swift toolchain (Command Line Tools or Xcode), macOS 13+.
 
 ```sh
-./build.sh        # compiles, assembles Mirror.app, ad-hoc codesigns it
-open Mirror.app
+./build.sh            # builds ./build/Mirror.app
+./build.sh --install  # also copies it to /Applications and launches it
 ```
 
 The ad-hoc codesign step is required so macOS gives the bundle a stable identity

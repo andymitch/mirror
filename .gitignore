@@ -3,6 +3,7 @@
 .swiftpm/
 
 # Built app bundle (produced by build.sh)
+build/
 Mirror.app/
 
 # macOS
